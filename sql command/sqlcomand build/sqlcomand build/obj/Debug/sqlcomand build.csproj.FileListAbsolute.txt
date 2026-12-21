@@ -1,0 +1,10 @@
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\bin\Debug\sqlcomand build.exe.config
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\bin\Debug\sqlcomand build.exe
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\bin\Debug\sqlcomand build.pdb
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\obj\Debug\sqlcomand build.csproj.AssemblyReference.cache
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\obj\Debug\sqlcomand_build.Form1.resources
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\obj\Debug\sqlcomand_build.Properties.Resources.resources
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\obj\Debug\sqlcomand build.csproj.GenerateResource.cache
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\obj\Debug\sqlcomand build.csproj.CoreCompileInputs.cache
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\obj\Debug\sqlcomand build.exe
+C:\Users\TAYO Computers\source\repos\sqlcomand build\sqlcomand build\obj\Debug\sqlcomand build.pdb
